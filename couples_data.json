@@ -1,0 +1,16 @@
+{
+  "992358605": {
+    "partner": 923996236,
+    "history": [],
+    "last_activity": "2026-03-25T01:24:05.665397",
+    "invite_code": "171a7b9e55a600f0",
+    "blacklist": []
+  },
+  "923996236": {
+    "partner": 992358605,
+    "history": [],
+    "last_activity": "2026-03-25T01:48:38.955006",
+    "invite_code": "efc46d9bb7f5e013",
+    "blacklist": []
+  }
+}
